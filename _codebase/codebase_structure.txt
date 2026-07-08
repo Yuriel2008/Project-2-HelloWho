@@ -1,0 +1,130 @@
+# Project-2-HelloWho | Structure | 2026-07-08 17:01:16
+
+.
+├── Project-2-HelloWho/
+│   ├── .local/
+│   │   └── state/
+│   │       └── replit/
+│   │           └── agent/
+│   │               ├── .agent_state_2877dfebf70817ac57a800fbbc721a0130c214d5.bin
+│   │               ├── .agent_state_dfa3f21614b8dc22343049c7702d54d54f9110de.bin
+│   │               ├── .agent_state_main.bin
+│   │               ├── .latest.json
+│   │               ├── rapid_build_success
+│   │               └── repl_state.bin
+│   ├── attached_assets/
+│   │   ├── Pasted--DOCTYPE-html-html-lang-en-head-meta-charset-UTF-8-meta-name-viewport--1763279653618_1763279653618.txt
+│   │   ├── Pasted--DOCTYPE-html-html-lang-en-head-meta-charset-UTF-8-meta-name-viewport--1763280636027_1763280636027.txt
+│   │   ├── Pasted--DOCTYPE-html-html-lang-en-head-meta-charset-UTF-8-meta-name-viewport--1763280874041_1763280874041.txt
+│   │   ├── Pasted--DOCTYPE-html-html-lang-en-head-meta-charset-UTF-8-meta-name-viewport--1763282215932_1763282215934.txt
+│   │   ├── Pasted--DOCTYPE-html-html-lang-en-head-meta-charset-UTF-8-meta-name-viewport--1763282346251_1763282346252.txt
+│   │   ├── Pasted--DOCTYPE-html-html-lang-en-head-meta-charset-UTF-8-meta-name-viewport--1763282470654_1763282470655.txt
+│   │   ├── Pasted--DOCTYPE-html-html-lang-en-head-meta-charset-UTF-8-meta-name-viewport--1763282560812_1763282560813.txt
+│   │   ├── Pasted--DOCTYPE-html-html-lang-en-head-meta-charset-UTF-8-meta-name-viewport--1763282657597_1763282657598.txt
+│   │   ├── Pasted--DOCTYPE-html-html-lang-en-head-meta-charset-UTF-8-meta-name-viewport--1763282705873_1763282705873.txt
+│   │   ├── Pasted--DOCTYPE-html-html-lang-en-head-meta-charset-UTF-8-meta-name-viewport--1763282805997_1763282805998.txt
+│   │   ├── Pasted--DOCTYPE-html-html-lang-en-head-meta-charset-UTF-8-meta-name-viewport--1763282842588_1763282842589.txt
+│   │   ├── Pasted--DOCTYPE-html-html-lang-en-head-meta-charset-UTF-8-meta-name-viewport--1763284263388_1763284263389.txt
+│   │   ├── Pasted--DOCTYPE-html-html-lang-en-head-meta-charset-UTF-8-meta-name-viewport--1763284431653_1763284431654.txt
+│   │   ├── Pasted--DOCTYPE-html-html-lang-en-head-meta-charset-UTF-8-meta-name-viewport--1763284835293_1763284835294.txt
+│   │   ├── Pasted--DOCTYPE-html-html-lang-en-head-meta-charset-UTF-8-meta-name-viewport--1763284987605_1763284987606.txt
+│   │   ├── Pasted-Act-as-a-Senior-Front-End-Developer-We-are-building-Lin_1766497915785.txt
+│   │   ├── Pasted-Act-as-a-Senior-Front-End-Developer-We-are-building-Lin_1766497931441.txt
+│   │   ├── Pasted-Thank-you-for-saying-that-It-means-a-lot-and-you-are-right-I-have-been-giving-you-complex-explana-1763284255816_1763284255818.txt
+│   │   └── Screenshot_20251117-185250_Replit_1763380450235.jpg
+│   ├── client/
+│   │   ├── public/
+│   │   │   └── favicon.png
+│   │   ├── src/
+│   │   │   ├── components/
+│   │   │   │   ├── ui/
+│   │   │   │   │   ├── accordion.tsx
+│   │   │   │   │   ├── alert-dialog.tsx
+│   │   │   │   │   ├── alert.tsx
+│   │   │   │   │   ├── aspect-ratio.tsx
+│   │   │   │   │   ├── avatar.tsx
+│   │   │   │   │   ├── badge.tsx
+│   │   │   │   │   ├── breadcrumb.tsx
+│   │   │   │   │   ├── button.tsx
+│   │   │   │   │   ├── calendar.tsx
+│   │   │   │   │   ├── card.tsx
+│   │   │   │   │   ├── carousel.tsx
+│   │   │   │   │   ├── chart.tsx
+│   │   │   │   │   ├── checkbox.tsx
+│   │   │   │   │   ├── collapsible.tsx
+│   │   │   │   │   ├── command.tsx
+│   │   │   │   │   ├── context-menu.tsx
+│   │   │   │   │   ├── dialog.tsx
+│   │   │   │   │   ├── drawer.tsx
+│   │   │   │   │   ├── dropdown-menu.tsx
+│   │   │   │   │   ├── form.tsx
+│   │   │   │   │   ├── hover-card.tsx
+│   │   │   │   │   ├── input-otp.tsx
+│   │   │   │   │   ├── input.tsx
+│   │   │   │   │   ├── label.tsx
+│   │   │   │   │   ├── menubar.tsx
+│   │   │   │   │   ├── navigation-menu.tsx
+│   │   │   │   │   ├── pagination.tsx
+│   │   │   │   │   ├── popover.tsx
+│   │   │   │   │   ├── progress.tsx
+│   │   │   │   │   ├── radio-group.tsx
+│   │   │   │   │   ├── resizable.tsx
+│   │   │   │   │   ├── scroll-area.tsx
+│   │   │   │   │   ├── select.tsx
+│   │   │   │   │   ├── separator.tsx
+│   │   │   │   │   ├── sheet.tsx
+│   │   │   │   │   ├── sidebar.tsx
+│   │   │   │   │   ├── skeleton.tsx
+│   │   │   │   │   ├── slider.tsx
+│   │   │   │   │   ├── switch.tsx
+│   │   │   │   │   ├── table.tsx
+│   │   │   │   │   ├── tabs.tsx
+│   │   │   │   │   ├── textarea.tsx
+│   │   │   │   │   ├── toast.tsx
+│   │   │   │   │   ├── toaster.tsx
+│   │   │   │   │   ├── toggle-group.tsx
+│   │   │   │   │   ├── toggle.tsx
+│   │   │   │   │   └── tooltip.tsx
+│   │   │   │   ├── MissionCard.tsx
+│   │   │   │   ├── Sidebar.tsx
+│   │   │   │   └── StreakCounter.tsx
+│   │   │   ├── hooks/
+│   │   │   │   ├── use-mobile.tsx
+│   │   │   │   └── use-toast.ts
+│   │   │   ├── lib/
+│   │   │   │   ├── queryClient.ts
+│   │   │   │   └── utils.ts
+│   │   │   ├── pages/
+│   │   │   │   ├── Home.tsx
+│   │   │   │   ├── not-found.tsx
+│   │   │   │   ├── Profile.tsx
+│   │   │   │   ├── Roadmap.tsx
+│   │   │   │   ├── Settings.tsx
+│   │   │   │   └── Stats.tsx
+│   │   │   ├── App.tsx
+│   │   │   ├── index.css
+│   │   │   └── main.tsx
+│   │   └── index.html
+│   ├── script/
+│   │   └── build.ts
+│   ├── server/
+│   │   ├── index.ts
+│   │   ├── routes.ts
+│   │   ├── static.ts
+│   │   ├── storage.ts
+│   │   └── vite.ts
+│   ├── shared/
+│   │   └── schema.ts
+│   ├── .gitignore
+│   ├── .replit
+│   ├── components.json
+│   ├── design_guidelines.md
+│   ├── drizzle.config.ts
+│   ├── Export
+│   ├── package-lock.json
+│   ├── package.json
+│   ├── postcss.config.js
+│   ├── tailwind.config.ts
+│   ├── tsconfig.json
+│   └── vite.config.ts
+└── README.md
